@@ -1,0 +1,27 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.pdb
+
+# Envs
+.venv/
+venv/
+.env
+.env.local
+.env.development
+.env.production
+
+# Build
+build/
+dist/
+*.spec
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+
+# PyInstaller
+*.exe
